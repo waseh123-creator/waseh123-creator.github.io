@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hafiz Muhammad Waseh, software engineering portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6f8;--ink:#10232e;--soft:#4c616d;--line:#c9d5dc;--accent:#1747c9;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1b24;--ink:#e8f0f4;--soft:#a3b6c1;--line:#29404e;--accent:#86a8ff;--on:#0d1b24;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0d1b24;--ink:#e8f0f4;--soft:#a3b6c1;--line:#29404e;--accent:#86a8ff;--on:#0d1b24;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--ink);font:18px/1.55 "Source Sans 3",system-ui,sans-serif}
+.wrap{max-width:62rem;margin:auto;padding:0 1.25rem}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(2.8rem,10vw,6.2rem);font-weight:800;letter-spacing:-.035em;margin:1.5rem 0}
+h2{font-size:2rem;margin-bottom:1.25rem}
+h3{font-size:1.3rem;font-weight:500}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;padding-top:1.25rem}
+header{padding-bottom:3.5rem}
+.lead{max-width:38rem;font-size:1.25rem;color:var(--soft)}
+.btn{display:inline-block;margin:1.5rem .75rem 0 0;padding:.65rem 1.2rem;border:2px solid var(--accent);border-radius:4px;text-decoration:none;font-weight:600}
+.main{background:var(--accent);color:var(--on)}
+section{border-top:1px solid var(--line);padding:3rem 0}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+button{font:inherit;padding:.35rem 1rem;border:1px solid var(--line);border-radius:99px;background:none;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.row{display:grid;grid-template-columns:1fr 2fr;gap:.5rem 2rem;padding:1.5rem 0;border-bottom:1px solid var(--line)}
+.row[hidden]{display:none}
+.row small{display:block;color:var(--soft);font-size:.95rem;margin-top:.4rem}
+ul{padding-left:1.1rem}
+@media(max-width:640px){.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<nav aria-label="Sections"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<h1>Hafiz Muhammad Waseh</h1>
+<p class="lead">I’m a software engineering student at UET Lahore. I build secure backends, AI apps that answer from real documents, and tools that check for online threats.</p>
+<a class="btn main" href="#projects">See my projects</a><a class="btn" href="https://github.com/waseh123-creator" target="_blank" rel="noopener">Visit my GitHub</a>
+<p class="lead" style="margin-top:1.5rem">Open to software engineering internships and entry-level roles.</p>
+</header>
+<main class="wrap">
+<section id="projects">
+<h2>Projects</h2>
+<div class="filters" role="group" aria-label="Filter projects">
+<button data-f="all" aria-pressed="true">All</button><button data-f="ai" aria-pressed="false">AI</button><button data-f="backend" aria-pressed="false">Backend and data</button><button data-f="security" aria-pressed="false">Security</button><button data-f="other" aria-pressed="false">Web and vision</button>
+</div>
+<article class="row" data-c="ai"><div><h3>RAG AI Assistants</h3><small>Python, Streamlit, FAISS, Sentence Transformers, Groq, LangChain</small></div><p>Answers questions from documents and hospital PDFs using hybrid retrieval (FAISS and keyword matching), and shows the source passages with every answer.</p></article>
+<article class="row" data-c="security ai"><div><h3>ThreatLens</h3><small>Python, Streamlit, VirusTotal, WHOIS, Google Gemini</small></div><p>Checks whether an IP address, domain or URL looks suspicious. It queries sources concurrently, explains results for three skill levels and falls back to rules when the AI is unavailable.</p></article>
+<article class="row" data-c="ai"><div><h3>AI Search Agent</h3><small>Python, CrewAI, Groq, DuckDuckGo, Streamlit</small></div><p>Two agents research a question: one analyzes live search results, the other writes a sourced answer. Includes model selection, history and downloads.</p></article>
+<article class="row" data-c="ai"><div><h3>AI Study-Pack Generator</h3><small>Python, Streamlit, Google Gemini</small></div><p>Turns a topic into notes, flashcards, quizzes and a study plan, at three difficulty levels in English, Roman Urdu or Urdu.</p></article>
+<article class="row" data-c="backend"><div><h3>Student Management API</h3><small>Python, FastAPI, SQLAlchemy, PostgreSQL, Pydantic</small></div><p>REST API with full create, read, update and delete operations, request validation and a scalable structure.</p></article>
+<article class="row" data-c="backend"><div><h3>TravelNestGlobal</h3><small>C#, .NET WinForms, SQL Server</small></div><p>Manages trips, transport, hotels, itineraries and budgets, with user and admin accounts, SQL views for reporting and data integrity constraints.</p></article>
+<article class="row" data-c="other"><div><h3>Health and Fitness System</h3><small>Python, HTML, CSS, JavaScript, LocalStorage</small></div><p>Calculates BMI, BMR and TDEE, then creates 7-day diet and workout plans based on the user’s goals.</p></article>
+<article class="row" data-c="other"><div><h3>AI Virtual Mouse</h3><small>Python, OpenCV, MediaPipe, NumPy, PyAutoGUI</small></div><p>Controls the cursor with hand gestures through a webcam, with cursor smoothing and stable gesture clicks.</p></article>
+</section>
+<section id="experience">
+<h2>Experience</h2>
+<div class="row"><div><h3>Backend Development Intern</h3><small>Interlink Enterprises</small></div><ul><li>Developed REST APIs with Python, FastAPI and Pydantic.</li><li>Designed PostgreSQL data models with SQLAlchemy and managed Alembic migrations.</li><li>Built JWT authentication with password hashing.</li><li>Tested APIs, containerized apps with Docker and supported deployment.</li></ul></div>
+<div class="row"><div><h3>Business Development Executive</h3><small>Nexora Tech, remote. Current role.</small></div><ul><li>Reach out to prospective clients and build relationships.</li><li>Explain the company’s services and move leads through the sales pipeline with the team.</li></ul></div>
+</section>
+<section id="skills">
+<h2>Skills</h2>
+<div class="row"><h3>Languages</h3><p>Python, C, C#, JavaScript, HTML, CSS, SQL</p></div>
+<div class="row"><h3>Backend and databases</h3><p>FastAPI, REST APIs, Pydantic, JWT, Alembic, Docker, PostgreSQL, SQLAlchemy, MySQL, SQL Server</p></div>
+<div class="row"><h3>AI</h3><p>RAG, CrewAI, FAISS, Sentence Transformers, LangChain, Gemini, Groq, prompt engineering, Streamlit</p></div>
+<div class="row"><h3>Security and vision</h3><p>Threat intelligence, VirusTotal, WHOIS, OpenCV, MediaPipe, NumPy, PyAutoGUI</p></div>
+<div class="row"><h3>Tools and concepts</h3><p>Git, GitHub, VS Code, Visual Studio, pgAdmin, n8n, Make, MS Office, OOP, database design, website development</p></div>
+<div class="row"><h3>How I work</h3><p>Problem solving, analytical thinking, teamwork, communication, teaching, time management, quick learning</p></div>
+</section>
+<section id="education">
+<h2>Education and achievements</h2>
+<div class="row"><h3>Education</h3><ul><li>BS Software Engineering, UET Lahore (in progress)</li><li>ICS, Punjab College Main Campus, Lahore</li><li>Matriculation (Science), Cantt Public School System, Lahore</li><li>Hifz-e-Quran, Wafaq-ul-Madaris Al-Arabia</li></ul></div>
+<div class="row"><h3>Achievements</h3><ul><li>Quaid-e-Azam Medal, school topper</li><li>Graphic Designing Internship, Interlink Enterprises</li><li>Engineering Boot Camp, University of Central Punjab</li><li>Basic Chinese Language Course</li></ul></div>
+<div class="row"><h3>Spoken languages</h3><p>Urdu (native), English (professional), Punjabi (fluent), Chinese (basic)</p></div>
+</section>
+<section id="contact">
+<h2>Let’s work together</h2>
+<p>Email me at <a href="mailto:wasehshah4@gmail.com">wasehshah4@gmail.com</a> or see my code on <a href="https://github.com/waseh123-creator" target="_blank" rel="noopener">GitHub</a>. I’m based in Lahore, Pakistan.</p>
+</section>
+</main>
+<script>
+const buttons=document.querySelectorAll('button[data-f]');
+buttons.forEach(b=>b.onclick=()=>{
+buttons.forEach(x=>x.setAttribute('aria-pressed',x===b));
+document.querySelectorAll('article').forEach(a=>a.hidden=b.dataset.f!=='all'&&!a.dataset.c.split(' ').includes(b.dataset.f));
+});
+</script>
+</body>
+</html>
